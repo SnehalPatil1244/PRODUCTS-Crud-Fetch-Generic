@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css"
+        integrity="sha384-xOolHFLEh07PJGoPkLv1IbcEPTNtaed2xpHsD9ESMhqIYd0nLMwNLD69Npy4HI+N" crossorigin="anonymous">
+    <title>Document</title>
+    <style>
+        body {
+            background-color: #ededed;
+        }
+
+        .spinner {
+            position: fixed;
+            top: 0;
+            left: 0;
+            height: 100vh;
+            width: 100%;
+            text-align: center;
+            align-content: center;
+            background: rgba(255, 255, 255, 0.7);
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="row justify-content-center">
+            <div class="col-md-6 mb-4">
+                <div class="card">
+                    <div class="card-header bg-primary text-white text-center">
+                        <h4 class="mb-0">Add Product</h4>
+                    </div>
+                    <div class="card-body">
+                        <form id="productForm">
+
+                            <div class="mb-3">
+                                <label class="form-label">Title</label>
+                                <input type="text" id="title" class="form-control">
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label">Description</label>
+                                <input type="text" id="description" class="form-control">
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label">Category</label>
+                                <input type="text" id="category" class="form-control">
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label">Price</label>
+                                <input type="number" id="price" class="form-control">
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label">Discount</label>
+                                <input type="text" id="discount" class="form-control">
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label">Brand</label>
+                                <input type="text" id="brand" class="form-control">
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label">Stock</label>
+                                <input type="number" id="stock" class="form-control">
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label">Rating</label>
+                                <input type="number" id="rating" class="form-control">
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label">Image URL</label>
+                                <input type="text" id="image" class="form-control">
+                            </div>
+                            <button type="submit" class="btn btn-outline-primary w-100" id="addprobtn"> Add
+                                Product</button>
+                            <button type="button" class="btn btn-outline-primary w-100 d-none" id="updateprobtn">Update
+                                Product</button>
+
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="productContainer" class="row"></div>
+    </div>
+
+
+    <div class="spinner d-none" id="spinner">
+        <div class="spinner-border" role="status">
+            <span class="sr-only"></span>
+        </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="./assets/js/app.js"></script>
+</body>
+
+</html>
